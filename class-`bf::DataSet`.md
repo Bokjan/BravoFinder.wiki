@@ -12,6 +12,6 @@ You should invoke this once before route calculations. A `std::runtime_error` ex
 ## `std::shared_ptr<bf::Result> bf::DataSet::FindRoute(const string &departure, const string &arrival)`
 We'll introduce the return type `bf::Result` later. 
 
-`departure` and `arrival` should be represented as ICAO code, case-insensitive. 
+`departure` and `arrival` should be represented as ICAO code, case-insensitively. 
 * Missing `SIDSTARS/ICAO.txt`: throwing `std::runtime_error`
 * The ICAO doesn't exist in `NAVDATA/airports.dat`: throwing `std::invalid_argument`
