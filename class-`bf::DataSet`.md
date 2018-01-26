@@ -1,5 +1,3 @@
-BravoFinder library is lightweight. On *nix, you `make install` it, then `#include <bfinder/bfinder.h>`.
-
 # Class `bf::DataSet`
 
 ## Constructor
